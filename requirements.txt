@@ -1,0 +1,46 @@
+# Telegram Bot Framework
+aiogram==3.4.0
+
+# Task Scheduling
+APScheduler==3.10.4
+
+# HTTP Requests
+requests==2.31.0
+httpx==0.25.2
+aiohttp==3.9.1
+
+# Image Processing
+Pillow==10.1.0
+numpy==1.26.3
+
+# Database & Caching
+redis==5.0.1
+
+# Configuration
+python-dotenv==1.0.0
+
+# AI & LLM
+openai==1.6.1
+
+# Payments
+aiocryptopay==1.1.0
+
+# Security
+bcrypt==4.1.1
+
+# Utilities
+expiringdict==1.2.2
+
+# Web Framework
+fastapi==0.109.0
+uvicorn==0.27.0
+
+# Testing
+pytest==7.4.3
+pytest-asyncio==0.21.1
+
+# Error Tracking (optional)
+sentry-sdk==1.38.0
+
+# Type Hints
+typing-extensions==4.9.0
